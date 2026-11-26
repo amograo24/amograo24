@@ -1,6 +1,6 @@
 ## Hi there 👋 I am Amog Rao
 
-I am currently a visiting student researcher at the Department of Computer Vision at MBZUAI (UAE).
+I am currently a Research Fellow at M365 Research (Microsoft).
 
 This page is currently in the process of being re-developed and updated.
 <!--
@@ -31,9 +31,9 @@ Two of my most recent deep learning projects revolve around **Lesion Segmentatio
 - Applied Research
 - Product Development -->
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=amograo24&theme=highcontrast)](https://streak-stats.demolab.com?user=amograo24&theme=highcontrast)
+<!--[![GitHub Streak](https://streak-stats.demolab.com?user=amograo24&theme=highcontrast)](https://streak-stats.demolab.com?user=amograo24&theme=highcontrast)
 
-<!--## 🔧 Technologies & Tools
+## 🔧 Technologies & Tools
 - Python
 - TensorFlow
 - Keras
